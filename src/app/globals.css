@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 40% 5%;
+  --foreground: 210 40% 98%;
+  --muted: 215 25% 20%;
+  --muted-foreground: 215 20% 75%;
+  --popover: 222 40% 5%;
+  --popover-foreground: 210 40% 98%;
+  --card: 222 40% 7%;
+  --card-foreground: 210 40% 98%;
+  --border: 218 25% 16%;
+  --input: 218 25% 16%;
+  --primary: 156 72% 50%;
+  --primary-foreground: 210 40% 12%;
+  --secondary: 200 70% 50%;
+  --secondary-foreground: 210 40% 12%;
+  --accent: 200 70% 50%;
+  --accent-foreground: 210 40% 12%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+  --ring: 156 72% 50%;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background: radial-gradient(circle at 20% 20%, #0b1933, #030712 45%),
+      radial-gradient(circle at 80% 30%, #0d223d, #030712 55%),
+      #030712;
+    font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+  }
+}
+
+.glass-card {
+  background: linear-gradient(120deg, rgba(13, 21, 37, 0.9), rgba(8, 16, 29, 0.9));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.accent-gradient {
+  background: linear-gradient(120deg, #34d399 0%, #0ea5e9 60%, #22d3ee 100%);
+}
+
+.hero-glow {
+  position: absolute;
+  inset: -20% 0 0 0;
+  background: radial-gradient(circle at 50% 0%, rgba(52, 211, 153, 0.08), transparent 35%),
+    radial-gradient(circle at 20% 0%, rgba(14, 165, 233, 0.08), transparent 25%),
+    radial-gradient(circle at 80% 10%, rgba(14, 165, 233, 0.08), transparent 30%);
+  filter: blur(30px);
+  z-index: 0;
+}
